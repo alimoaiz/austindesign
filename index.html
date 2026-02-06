@@ -1,0 +1,1360 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Real Estate Property Listings</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.min.css" />
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" />
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600;700;800&family=Hind:wght@400&family=Open+Sans:wght@400&family=Plus+Jakarta+Sans:wght@600&display=swap" rel="stylesheet" />
+
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <!-- Top Bar -->
+    <div class="top-bar bg-dark text-white py-2">
+        <div class="container-fluid px-lg-5">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <div class="d-flex flex-wrap gap-4">
+                        <div class="d-flex align-items-center gap-2">
+                            <i class="bi bi-envelope"></i>
+                            <span class="small">Email Address: <strong>sales@domain.com</strong></span
+                >
+              </div>
+              <div class="d-flex align-items-center gap-2">
+                <i class="bi bi-telephone"></i>
+                <span class="small"
+                  >Phone Number: <strong>(888) 0000-000</strong></span
+                >
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 text-end d-none d-md-block">
+            <div class="social-icons d-inline-flex gap-2">
+              <a href="#" class="text-white"><i class="bi bi-facebook"></i></a>
+              <a href="#" class="text-white"><i class="bi bi-twitter"></i></a>
+              <a href="#" class="text-white"><i class="bi bi-instagram"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Main Navigation -->
+    <nav
+      class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top"
+    >
+      <div class="container-fluid px-lg-5">
+        <a class="navbar-brand fw-bold fs-4" href="#">LOGO HERE</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+                            </button>
+                            <div class="collapse navbar-collapse" id="navbarNav">
+                                <ul class="navbar-nav mx-auto">
+                                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                                    <li class="nav-item">
+                                        <a class="nav-link" href="#about">About Us</a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a class="nav-link" href="#services">Services</a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a class="nav-link" href="#find-stay">Find My Stay</a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a class="nav-link" href="#blogs">Blogs</a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a class="nav-link" href="#review">Review</a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a class="nav-link" href="#contact">Contact Us</a>
+                                    </li>
+                                </ul>
+                                <button class="btn btn-primary px-4">BOOK NOW</button>
+                            </div>
+                        </div>
+                        </nav>
+
+                        <!-- Hero Section -->
+                        <section id="home" class="hero-section position-relative">
+                            <div class="hero-overlay"></div>
+                            <img src="https://c.animaapp.com/mgsfr7r8BUPWxM/img/logo-make-11-06-2023-9-1.png" alt="Hero background" class="hero-bg" />
+
+                            <div class="container-fluid px-lg-5">
+                                <div class="row align-items-center min-vh-100">
+                                    <div class="col-lg-6 text-white hero-content">
+                                        <h1 class="display-3 fw-bold mb-4">
+                                            Your Dream Home<br />is Just a Click Away
+                                        </h1>
+                                        <p class="lead mb-4">
+                                            Explore verified listings, detailed photos, and 360° tours of properties. Find a space that fits your lifestyle today.
+                                        </p>
+                                        <button class="btn btn-primary btn-lg px-5">
+              EXPLORE NOW YOUR DREAM
+            </button>
+                                    </div>
+
+                                    <div class="col-lg-6">
+                                        <div class="search-card bg-white rounded-4 p-4 shadow-lg">
+                                            <h2 class="h3 fw-bold mb-2">Find. Rent. Live.</h2>
+                                            <p class="text-muted mb-4">
+                                                Search for your ideal rental quickly with our easy-to-use platform. Your new home is waiting.
+                                            </p>
+
+                                            <form>
+                                                <div class="mb-3">
+                                                    <div class="input-group">
+                                                        <span class="input-group-text bg-light border-0"><i class="bi bi-geo-alt"></i
+                    ></span>
+                                                        <input type="text" class="form-control border-0 bg-light" placeholder="Select your Destination" />
+                                                    </div>
+                                                </div>
+
+                                                <div class="mb-3">
+                                                    <div class="input-group">
+                                                        <span class="input-group-text bg-light border-0"><i class="bi bi-house"></i
+                    ></span>
+                                                        <select class="form-select border-0 bg-light">
+                      <option>Property Type</option>
+                      <option>Apartment</option>
+                      <option>House</option>
+                      <option>Villa</option>
+                    </select>
+                                                    </div>
+                                                </div>
+
+                                                <div class="mb-3">
+                                                    <div class="input-group">
+                                                        <span class="input-group-text bg-light border-0"><i class="bi bi-calendar"></i
+                    ></span>
+                                                        <input type="text" class="form-control border-0 bg-light" placeholder="Reservation Dates" />
+                                                    </div>
+                                                </div>
+
+                                                <div class="mb-4">
+                                                    <div class="input-group">
+                                                        <span class="input-group-text bg-light border-0"><i class="bi bi-people"></i
+                    ></span>
+                                                        <input type="number" class="form-control border-0 bg-light" placeholder="Guests" min="1" />
+                                                    </div>
+                                                </div>
+
+                                                <div class="mb-4">
+                                                    <label class="form-label fw-bold">Price Range</label>
+                                                    <input type="range" class="form-range" min="1000" max="10000" step="100" value="5000" id="priceRange" />
+                                                    <div class="d-flex justify-content-between">
+                                                        <span class="text-muted">$1,000</span>
+                                                        <span class="text-primary fw-bold" id="priceValue">$5,000</span
+                    >
+                    <span class="text-muted">$10,000</span>
+                                                    </div>
+                                                </div>
+
+                                                <button type="submit" class="btn btn-primary w-100 py-3 fw-bold">
+                  SEARCH YOUR DREAM HOUSE
+                </button>
+                                            </form>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+
+                        <!-- Properties By Cities Section -->
+
+                        <!-- About Section -->
+                        <section id="about" class="py-5">
+                            <div class="container-fluid px-lg-5 py-5">
+                                <div class="row align-items-center">
+                                    <div class="col-lg-6 mb-4 mb-lg-0">
+                                        <img src="https://c.animaapp.com/mgsfr7r8BUPWxM/img/3d-rendering-modern-dining-room-living-room-with-retro-armchair-.png" alt="Modern living room" class="img-fluid rounded" />
+                                    </div>
+                                    <div class="col-lg-6">
+                                        <div class="bg-primary text-white p-5 rounded">
+                                            <h2 class="display-5 fw-bold mb-4">
+                                                Welcome To<br />Your Domain Name
+                                            </h2>
+                                            <p class="mb-4">
+                                                Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has
+                                                survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged.
+                                            </p>
+
+                                            <ul class="list-unstyled mb-4">
+                                                <li class="mb-2">
+                                                    <i class="bi bi-check-circle-fill me-2"></i> Lorem Ipsum is simply dummy
+                                                </li>
+                                                <li class="mb-2">
+                                                    <i class="bi bi-check-circle-fill me-2"></i> Lorem Ipsum is simply dummy
+                                                </li>
+                                                <li class="mb-2">
+                                                    <i class="bi bi-check-circle-fill me-2"></i> Lorem Ipsum is simply
+                                                </li>
+                                                <li class="mb-2">
+                                                    <i class="bi bi-check-circle-fill me-2"></i> Lorem Ipsum is simply
+                                                </li>
+                                            </ul>
+
+                                            <button class="btn btn-light btn-lg px-4">
+                EXPLORE NOW WHAT WE DO
+              </button>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Features -->
+                                <div class="row g-4 mt-5">
+                                    <div class="col-md-6 col-lg-3">
+                                        <div class="feature-card text-center p-4">
+                                            <h5 class="fw-bold mb-3">Same Stays, Better Rates</h5>
+                                            <p class="text-muted">
+                                                Better rates than major booking sites without compromising quality. Book within 30 days for maximum savings.
+                                            </p>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6 col-lg-3">
+                                        <div class="feature-card text-center p-4">
+                                            <h5 class="fw-bold mb-3">Seamless Process</h5>
+                                            <p class="text-muted">
+                                                Reserve with confidence and receive instant confirmation on all bookings.
+                                            </p>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6 col-lg-3">
+                                        <div class="feature-card text-center p-4">
+                                            <h5 class="fw-bold mb-3">Real Support</h5>
+                                            <p class="text-muted">
+                                                A dedicated team of professionals is here to support you in every step of the way.
+                                            </p>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6 col-lg-3">
+                                        <div class="feature-card text-center p-4">
+                                            <h5 class="fw-bold mb-3">A Place For Everyone</h5>
+                                            <p class="text-muted">
+                                                We celebrate inclusion, diversity, and the joy of traveling together.
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+                        <section id="find-stay" class="py-5 bg-primary text-white position-relative">
+                            <div class="curved-bg"></div>
+                            <div class="container py-5">
+                                <h2 class="text-center display-5 fw-bold mb-3">Properties By Cities</h2>
+                                <p class="text-center mb-5">Aliquam lacinia diam quis lacus euismod</p>
+
+                                <div class="row g-4">
+                                    <div class="col-md-6 col-lg-3">
+                                        <div class="city-card d-flex align-items-center gap-3 p-3 rounded">
+                                            <div class="city-img" style="
+                  background-image: url('https://c.animaapp.com/mgsfr7r8BUPWxM/img/p1-jpg.png');
+                "></div>
+                                            <div>
+                                                <h5 class="mb-1">New York</h5>
+                                                <p class="mb-0 small">10 Properties</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6 col-lg-3">
+                                        <div class="city-card d-flex align-items-center gap-3 p-3 rounded">
+                                            <div class="city-img" style="
+                  background-image: url('https://c.animaapp.com/mgsfr7r8BUPWxM/img/p2-1-jpg.png');
+                "></div>
+                                            <div>
+                                                <h5 class="mb-1">Chicago</h5>
+                                                <p class="mb-0 small">1 Property</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6 col-lg-3">
+                                        <div class="city-card d-flex align-items-center gap-3 p-3 rounded">
+                                            <div class="city-img" style="
+                  background-image: url('https://c.animaapp.com/mgsfr7r8BUPWxM/img/p3-1-jpg.png');
+                "></div>
+                                            <div>
+                                                <h5 class="mb-1">Manhattan</h5>
+                                                <p class="mb-0 small">0 Properties</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6 col-lg-3">
+                                        <div class="city-card d-flex align-items-center gap-3 p-3 rounded">
+                                            <div class="city-img" style="
+                  background-image: url('https://c.animaapp.com/mgsfr7r8BUPWxM/img/p4-1-jpg.png');
+                "></div>
+                                            <div>
+                                                <h5 class="mb-1">San Diego</h5>
+                                                <p class="mb-0 small">1 Property</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6 col-lg-3">
+                                        <div class="city-card d-flex align-items-center gap-3 p-3 rounded">
+                                            <div class="city-img" style="
+                  background-image: url('https://c.animaapp.com/mgsfr7r8BUPWxM/img/p5-1-jpg.png');
+                "></div>
+                                            <div>
+                                                <h5 class="mb-1">San Francisco</h5>
+                                                <p class="mb-0 small">1 Property</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6 col-lg-3">
+                                        <div class="city-card d-flex align-items-center gap-3 p-3 rounded">
+                                            <div class="city-img" style="
+                  background-image: url('https://c.animaapp.com/mgsfr7r8BUPWxM/img/p6-1-jpg.png');
+                "></div>
+                                            <div>
+                                                <h5 class="mb-1">Los Angeles</h5>
+                                                <p class="mb-0 small">2 Properties</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6 col-lg-3">
+                                        <div class="city-card d-flex align-items-center gap-3 p-3 rounded">
+                                            <div class="city-img" style="
+                  background-image: url('https://c.animaapp.com/mgsfr7r8BUPWxM/img/p7-1-jpg.png');
+                "></div>
+                                            <div>
+                                                <h5 class="mb-1">California</h5>
+                                                <p class="mb-0 small">0 Properties</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6 col-lg-3">
+                                        <div class="city-card d-flex align-items-center gap-3 p-3 rounded">
+                                            <div class="city-img" style="
+                  background-image: url('https://c.animaapp.com/mgsfr7r8BUPWxM/img/p8-1-jpg.png');
+                "></div>
+                                            <div>
+                                                <h5 class="mb-1">New Jersey</h5>
+                                                <p class="mb-0 small">0 Properties</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+
+                        <!-- Featured Properties Section -->
+                        <section class="py-5 bg-dark text-white">
+                            <div class="container py-5">
+                                <h2 class="text-center display-5 fw-bold mb-3">
+                                    Lorem Ipsum Is Simply Dummy
+                                </h2>
+                                <p class="text-center text-muted mb-5">
+                                    Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s.
+                                </p>
+
+                                <!-- Property Carousel -->
+                                <div id="propertyCarousel" class="carousel slide position-relative" data-bs-ride="false">
+                                    <div class="carousel-inner">
+                                        <!-- Slide 1 -->
+                                        <div class="carousel-item active">
+                                            <div class="row g-4">
+                                                <div class="col-lg-4">
+                                                    <div class="property-card bg-white text-dark rounded overflow-hidden">
+                                                        <div class="property-img-wrapper">
+                                                            <img src="https://c.animaapp.com/mgsfr7r8BUPWxM/img/rectangle-9007-2.png" alt="Property" class="w-100" />
+                                                            <span class="badge bg-primary position-absolute top-0 end-0 m-3">NEW CONSTRUCTION</span
+                      >
+                    </div>
+                    <div class="p-4">
+                      <h4 class="fw-bold mb-3">ELEVATE YOUR RESIDENCES</h4>
+                      <p class="text-muted mb-4">
+                        Lorem Ipsum is simply dummy text of the printing and
+                        typesetting industry.
+                      </p>
+
+                      <div
+                        class="d-flex justify-content-between align-items-center mb-3 pb-3 border-bottom"
+                      >
+                        <div class="d-flex align-items-center gap-2">
+                          <i class="bi bi-geo-alt text-primary"></i>
+                          <small>HUDSON, USA</small>
+                        </div>
+                        <div class="d-flex align-items-center gap-2">
+                          <i class="bi bi-house text-primary"></i>
+                          <small>FAMILY HOUSE</small>
+                        </div>
+                      </div>
+
+                      <div
+                        class="d-flex justify-content-between align-items-center mb-3"
+                      >
+                        <div class="d-flex align-items-center gap-2">
+                          <img
+                            src="https://c.animaapp.com/mgsfr7r8BUPWxM/img/ellipse-121-2.png"
+                            alt="Agent"
+                            class="rounded-circle"
+                            width="40"
+                          />
+                          <div>
+                            <small class="fw-bold d-block">MICHAEL SMITH</small>
+                            <div class="text-warning small">
+                              <i class="fas fa-star"></i>
+                              <i class="fas fa-star"></i>
+                              <i class="fas fa-star"></i>
+                              <i class="fas fa-star"></i>
+                              <i class="fas fa-star"></i>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+
+                      <button class="btn btn-primary w-100">
+                        Explore Now Your Dream
+                      </button>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-lg-4">
+                  <div
+                    class="property-card bg-primary text-white rounded overflow-hidden border border-white border-3"
+                  >
+                    <div class="property-img-wrapper">
+                      <img
+                        src="https://c.animaapp.com/mgsfr7r8BUPWxM/img/rectangle-9007-2.png"
+                        alt="Property"
+                        class="w-100"
+                      />
+                      <span
+                        class="badge bg-white text-primary position-absolute top-0 end-0 m-3"
+                        >NEW CONSTRUCTION</span
+                      >
+                    </div>
+                    <div class="p-4">
+                      <h4 class="fw-bold mb-3">ELEVATE YOUR RESIDENCES</h4>
+                      <p class="mb-4 opacity-75">
+                        Lorem Ipsum is simply dummy text of the printing and
+                        typesetting industry.
+                      </p>
+
+                      <div
+                        class="d-flex justify-content-between align-items-center mb-3 pb-3 border-bottom border-white"
+                      >
+                        <div class="d-flex align-items-center gap-2">
+                          <i class="bi bi-geo-alt"></i>
+                          <small>HUDSON, USA</small>
+                        </div>
+                        <div class="d-flex align-items-center gap-2">
+                          <i class="bi bi-house"></i>
+                          <small>FAMILY HOUSE</small>
+                        </div>
+                      </div>
+
+                      <div
+                        class="d-flex justify-content-between align-items-center mb-3"
+                      >
+                        <div class="d-flex align-items-center gap-2">
+                          <img
+                            src="https://c.animaapp.com/mgsfr7r8BUPWxM/img/ellipse-121-2.png"
+                            alt="Agent"
+                            class="rounded-circle"
+                            width="40"
+                          />
+                          <div>
+                            <small class="fw-bold d-block">MICHAEL SMITH</small>
+                            <div class="text-warning small">
+                              <i class="fas fa-star"></i>
+                              <i class="fas fa-star"></i>
+                              <i class="fas fa-star"></i>
+                              <i class="fas fa-star"></i>
+                              <i class="fas fa-star"></i>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+
+                      <button class="btn btn-dark w-100">
+                        Explore Now Your Dream
+                      </button>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-lg-4">
+                  <div
+                    class="property-card bg-white text-dark rounded overflow-hidden"
+                  >
+                    <div class="property-img-wrapper">
+                      <img
+                        src="https://c.animaapp.com/mgsfr7r8BUPWxM/img/rectangle-9007-2.png"
+                        alt="Property"
+                        class="w-100"
+                      />
+                      <span
+                        class="badge bg-primary position-absolute top-0 end-0 m-3"
+                        >NEW CONSTRUCTION</span
+                      >
+                    </div>
+                    <div class="p-4">
+                      <h4 class="fw-bold mb-3">ELEVATE YOUR RESIDENCES</h4>
+                      <p class="text-muted mb-4">
+                        Lorem Ipsum is simply dummy text of the printing and
+                        typesetting industry.
+                      </p>
+
+                      <div
+                        class="d-flex justify-content-between align-items-center mb-3 pb-3 border-bottom"
+                      >
+                        <div class="d-flex align-items-center gap-2">
+                          <i class="bi bi-geo-alt text-primary"></i>
+                          <small>HUDSON, USA</small>
+                        </div>
+                        <div class="d-flex align-items-center gap-2">
+                          <i class="bi bi-house text-primary"></i>
+                          <small>FAMILY HOUSE</small>
+                        </div>
+                      </div>
+
+                      <div
+                        class="d-flex justify-content-between align-items-center mb-3"
+                      >
+                        <div class="d-flex align-items-center gap-2">
+                          <img
+                            src="https://c.animaapp.com/mgsfr7r8BUPWxM/img/ellipse-121-2.png"
+                            alt="Agent"
+                            class="rounded-circle"
+                            width="40"
+                          />
+                          <div>
+                            <small class="fw-bold d-block">MICHAEL SMITH</small>
+                            <div class="text-warning small">
+                              <i class="fas fa-star"></i>
+                              <i class="fas fa-star"></i>
+                              <i class="fas fa-star"></i>
+                              <i class="fas fa-star"></i>
+                              <i class="fas fa-star"></i>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+
+                      <button class="btn btn-primary w-100">
+                        Explore Now Your Dream
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="carousel-item">
+              <div class="row g-4">
+                <div class="col-lg-4">
+                  <div
+                    class="property-card bg-white text-dark rounded overflow-hidden"
+                  >
+                    <div class="property-img-wrapper">
+                      <img
+                        src="https://c.animaapp.com/mgsfr7r8BUPWxM/img/rectangle-9007-2.png"
+                        alt="Property"
+                        class="w-100"
+                      />
+                      <span
+                        class="badge bg-primary position-absolute top-0 end-0 m-3"
+                        >NEW CONSTRUCTION</span
+                      >
+                    </div>
+                    <div class="p-4">
+                      <h4 class="fw-bold mb-3">MODERN LIVING SPACES</h4>
+                      <p class="text-muted mb-4">
+                        Lorem Ipsum is simply dummy text of the printing and
+                        typesetting industry.
+                      </p>
+
+                      <div
+                        class="d-flex justify-content-between align-items-center mb-3 pb-3 border-bottom"
+                      >
+                        <div class="d-flex align-items-center gap-2">
+                          <i class="bi bi-geo-alt text-primary"></i>
+                          <small>NEW YORK, USA</small>
+                        </div>
+                        <div class="d-flex align-items-center gap-2">
+                          <i class="bi bi-house text-primary"></i>
+                          <small>APARTMENT</small>
+                        </div>
+                      </div>
+
+                      <div
+                        class="d-flex justify-content-between align-items-center mb-3"
+                      >
+                        <div class="d-flex align-items-center gap-2">
+                          <img
+                            src="https://c.animaapp.com/mgsfr7r8BUPWxM/img/ellipse-121-2.png"
+                            alt="Agent"
+                            class="rounded-circle"
+                            width="40"
+                          />
+                          <div>
+                            <small class="fw-bold d-block">SARAH JOHNSON</small>
+                            <div class="text-warning small">
+                              <i class="fas fa-star"></i>
+                              <i class="fas fa-star"></i>
+                              <i class="fas fa-star"></i>
+                              <i class="fas fa-star"></i>
+                              <i class="fas fa-star"></i>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+
+                      <button class="btn btn-primary w-100">
+                        Explore Now Your Dream
+                      </button>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-lg-4">
+                  <div
+                    class="property-card bg-white text-dark rounded overflow-hidden"
+                  >
+                    <div class="property-img-wrapper">
+                      <img
+                        src="https://c.animaapp.com/mgsfr7r8BUPWxM/img/rectangle-9007-2.png"
+                        alt="Property"
+                        class="w-100"
+                      />
+                      <span
+                        class="badge bg-primary position-absolute top-0 end-0 m-3"
+                        >NEW CONSTRUCTION</span
+                      >
+                    </div>
+                    <div class="p-4">
+                      <h4 class="fw-bold mb-3">LUXURY VILLAS</h4>
+                      <p class="text-muted mb-4">
+                        Lorem Ipsum is simply dummy text of the printing and
+                        typesetting industry.
+                      </p>
+
+                      <div
+                        class="d-flex justify-content-between align-items-center mb-3 pb-3 border-bottom"
+                      >
+                        <div class="d-flex align-items-center gap-2">
+                          <i class="bi bi-geo-alt text-primary"></i>
+                          <small>CALIFORNIA, USA</small>
+                        </div>
+                        <div class="d-flex align-items-center gap-2">
+                          <i class="bi bi-house text-primary"></i>
+                          <small>VILLA</small>
+                        </div>
+                      </div>
+
+                      <div
+                        class="d-flex justify-content-between align-items-center mb-3"
+                      >
+                        <div class="d-flex align-items-center gap-2">
+                          <img
+                            src="https://c.animaapp.com/mgsfr7r8BUPWxM/img/ellipse-121-2.png"
+                            alt="Agent"
+                            class="rounded-circle"
+                            width="40"
+                          />
+                          <div>
+                            <small class="fw-bold d-block">JOHN DOE</small>
+                            <div class="text-warning small">
+                              <i class="fas fa-star"></i>
+                              <i class="fas fa-star"></i>
+                              <i class="fas fa-star"></i>
+                              <i class="fas fa-star"></i>
+                              <i class="fas fa-star"></i>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+
+                      <button class="btn btn-primary w-100">
+                        Explore Now Your Dream
+                      </button>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-lg-4">
+                  <div
+                    class="property-card bg-primary text-white rounded overflow-hidden border border-white border-3"
+                  >
+                    <div class="property-img-wrapper">
+                      <img
+                        src="https://c.animaapp.com/mgsfr7r8BUPWxM/img/rectangle-9007-2.png"
+                        alt="Property"
+                        class="w-100"
+                      />
+                      <span
+                        class="badge bg-white text-primary position-absolute top-0 end-0 m-3"
+                        >NEW CONSTRUCTION</span
+                      >
+                    </div>
+                    <div class="p-4">
+                      <h4 class="fw-bold mb-3">PREMIUM ESTATES</h4>
+                      <p class="mb-4 opacity-75">
+                        Lorem Ipsum is simply dummy text of the printing and
+                        typesetting industry.
+                      </p>
+
+                      <div
+                        class="d-flex justify-content-between align-items-center mb-3 pb-3 border-bottom border-white"
+                      >
+                        <div class="d-flex align-items-center gap-2">
+                          <i class="bi bi-geo-alt"></i>
+                          <small>MIAMI, USA</small>
+                        </div>
+                        <div class="d-flex align-items-center gap-2">
+                          <i class="bi bi-house"></i>
+                          <small>ESTATE</small>
+                        </div>
+                      </div>
+
+                      <div
+                        class="d-flex justify-content-between align-items-center mb-3"
+                      >
+                        <div class="d-flex align-items-center gap-2">
+                          <img
+                            src="https://c.animaapp.com/mgsfr7r8BUPWxM/img/ellipse-121-2.png"
+                            alt="Agent"
+                            class="rounded-circle"
+                            width="40"
+                          />
+                          <div>
+                            <small class="fw-bold d-block">EMMA WILSON</small>
+                            <div class="text-warning small">
+                              <i class="fas fa-star"></i>
+                              <i class="fas fa-star"></i>
+                              <i class="fas fa-star"></i>
+                              <i class="fas fa-star"></i>
+                              <i class="fas fa-star"></i>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+
+                      <button class="btn btn-dark w-100">
+                        Explore Now Your Dream
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Custom Navigation Buttons -->
+          <button
+            class="carousel-control-prev custom-carousel-control"
+            type="button"
+            data-bs-target="#propertyCarousel"
+            data-bs-slide="prev"
+          >
+            <span class="carousel-control-icon">
+              <i class="bi bi-chevron-left"></i>
+            </span>
+                                                            <span class="visually-hidden">Previous</span>
+                                                            </button>
+                                                            <button class="carousel-control-next custom-carousel-control" type="button" data-bs-target="#propertyCarousel" data-bs-slide="next">
+            <span class="carousel-control-icon">
+              <i class="bi bi-chevron-right"></i>
+            </span>
+            <span class="visually-hidden">Next</span>
+          </button>
+                                                        </div>
+                                                    </div>
+                        </section>
+
+                        <!-- Services Section -->
+                        <section id="services" class="py-5 bg-primary text-white">
+                            <div class="container py-5">
+                                <h2 class="text-center display-5 fw-bold mb-5">
+                                    Real Estate Investment And Consulting<br />Customized For You
+                                </h2>
+
+                                <div class="row g-4">
+                                    <div class="col-lg-4">
+                                        <div class="service-card bg-dark bg-opacity-25 p-4 rounded border border-white">
+                                            <div class="mb-4">
+                                                <i class="bi bi-graph-up-arrow display-4"></i>
+                                            </div>
+                                            <h4 class="fw-bold mb-3">Property Investment<br />Assistance</h4>
+                                            <p class="mb-4">
+                                                Helping you sell your property quickly and at the best price with expert marketing, negotiation, and closing support.
+                                            </p>
+                                            <button class="btn btn-outline-light">Explore Now</button>
+                                        </div>
+                                    </div>
+
+                                    <div class="col-lg-4">
+                                        <div class="service-card bg-white text-dark p-4 rounded">
+                                            <div class="mb-4">
+                                                <i class="bi bi-house-check display-4 text-primary"></i>
+                                            </div>
+                                            <h4 class="fw-bold mb-3">Property Selling<br />Assistance</h4>
+                                            <p class="mb-4">
+                                                Expert guidance to help you find, evaluate, and purchase the perfect property with ease and confidence.
+                                            </p>
+                                            <button class="btn btn-primary">Explore Now</button>
+                                        </div>
+                                    </div>
+
+                                    <div class="col-lg-4">
+                                        <div class="service-card bg-dark bg-opacity-25 p-4 rounded border border-white">
+                                            <div class="mb-4">
+                                                <i class="bi bi-clipboard-check display-4"></i>
+                                            </div>
+                                            <h4 class="fw-bold mb-3">Property Consulting<br />Services</h4>
+                                            <p class="mb-4">
+                                                Assisting landlords and tenants in finding the perfect rental match with seamless leasing and management solutions.
+                                            </p>
+                                            <button class="btn btn-outline-light">Explore Now</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+
+                        <!-- CTA Section -->
+                        <section class="cta-section py-5 text-white position-relative">
+                            <div class="cta-overlay"></div>
+                            <div class="container py-5 position-relative">
+                                <div class="text-center">
+                                    <h5 class="mb-3">Buy or Sell</h5>
+                                    <h2 class="display-5 fw-bold mb-4">
+                                        Looking To Buy A New Property Or Sell An Existing One?<br />Home Provides an Awesome Solution!
+                                    </h2>
+                                    <div class="d-flex flex-wrap justify-content-center gap-3">
+                                        <button class="btn btn-primary btn-lg px-5">
+              Learn More About Buy
+            </button>
+                                        <button class="btn btn-outline-light btn-lg px-5">
+              Learn More About Sell
+            </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+
+                        <!-- Process Section -->
+                        <section class="py-5">
+                            <div class="container py-5">
+                                <h2 class="text-center display-5 fw-bold mb-5 text-gradient">
+                                    EXPLORE PROPERTIES, CONNECT WITH EXPERTS,<br />AND SEAL THE DEAL
+                                </h2>
+
+                                <div class="row g-4 position-relative">
+                                    <div class="process-line d-none d-lg-block"></div>
+
+                                    <div class="col-lg-4">
+                                        <div class="text-center">
+                                            <div class="process-icon bg-primary text-white rounded-circle mx-auto mb-3 d-flex align-items-center justify-content-center">
+                                                <span class="badge bg-dark position-absolute top-0 end-0">1.</span
+                >
+                <i class="bi bi-search display-5"></i>
+              </div>
+              <h4 class="fw-bold mb-3 text-primary">Explore Properties</h4>
+              <p class="text-muted">
+                Browse a wide selection of properties to find the perfect home.
+              </p>
+            </div>
+          </div>
+
+          <div class="col-lg-4">
+            <div class="text-center">
+              <div
+                class="process-icon bg-light text-dark rounded-circle mx-auto mb-3 d-flex align-items-center justify-content-center border border-2"
+              >
+                <span class="badge bg-secondary position-absolute top-0 end-0"
+                  >2.</span
+                >
+                <i class="bi bi-people display-5"></i>
+              </div>
+              <h4 class="fw-bold mb-3">Connect with Experts</h4>
+              <p class="text-muted">
+                Get professional guidance from real estate experts to make
+                informed decisions.
+              </p>
+            </div>
+          </div>
+
+          <div class="col-lg-4">
+            <div class="text-center">
+              <div
+                class="process-icon bg-light text-dark rounded-circle mx-auto mb-3 d-flex align-items-center justify-content-center border border-2"
+              >
+                <span class="badge bg-secondary position-absolute top-0 end-0"
+                  >3.</span
+                >
+                <i class="bi bi-check-circle display-5"></i>
+              </div>
+              <h4 class="fw-bold mb-3">Seal the Deal</h4>
+              <p class="text-muted">
+                Navigate negotiations and finalize transactions smoothly
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="review" class="py-5 bg-light">
+      <div class="container py-5">
+        <h2 class="text-center display-5 fw-bold mb-3">
+          Why They <span class="text-primary">Love Us</span>
+                                                </h2>
+                                                <p class="text-center text-muted mb-5">
+                                                    Discover the voices of our satisfied clients who have experienced firsthand the exceptional service and expertise we provide in helping them find their dream homes.
+                                                </p>
+
+                                                <!-- Testimonial Carousel -->
+                                                <div id="testimonialCarousel" class="carousel slide position-relative" data-bs-ride="carousel">
+                                                    <div class="carousel-inner">
+                                                        <div class="carousel-item active">
+                                                            <div class="row g-4">
+                                                                <div class="col-lg-4">
+                                                                    <div class="testimonial-card bg-white p-4 rounded shadow-sm">
+                                                                        <div class="mb-3">
+                                                                            <i class="fas fa-star text-primary"></i>
+                                                                            <i class="fas fa-star text-primary"></i>
+                                                                            <i class="fas fa-star text-primary"></i>
+                                                                            <i class="fas fa-star text-primary"></i>
+                                                                            <i class="fas fa-star text-primary"></i>
+                                                                        </div>
+                                                                        <p class="mb-4">
+                                                                            Royal Residence made my home-buying experience smooth and enjoyable. Their team was professional, responsive, and dedicated to helping me find the perfect property that suited my needs. I highly recommend their services!
+                                                                        </p>
+                                                                        <div class="d-flex align-items-center gap-3">
+                                                                            <img src="https://c.animaapp.com/mgsfr7r8BUPWxM/img/img9-png.png" alt="Sarah Johnson" class="rounded-circle" width="60" />
+                                                                            <div>
+                                                                                <h6 class="mb-0 fw-bold">Sarah Johnson</h6>
+                                                                                <small class="text-muted">Homeowner</small>
+                                                                            </div>
+                                                                        </div>
+                                                                    </div>
+                                                                </div>
+
+                                                                <div class="col-lg-4">
+                                                                    <div class="testimonial-card bg-white p-4 rounded shadow-sm">
+                                                                        <div class="mb-3">
+                                                                            <i class="fas fa-star text-primary"></i>
+                                                                            <i class="fas fa-star text-primary"></i>
+                                                                            <i class="fas fa-star text-primary"></i>
+                                                                            <i class="fas fa-star text-primary"></i>
+                                                                            <i class="fas fa-star text-primary"></i>
+                                                                        </div>
+                                                                        <p class="mb-4">
+                                                                            I had a great experience with the Royal Residence team. They listened to my needs and provided excellent options. Great service and very knowledgeable!
+                                                                        </p>
+                                                                        <div class="d-flex align-items-center gap-3">
+                                                                            <img src="https://c.animaapp.com/mgsfr7r8BUPWxM/img/img10-png.png" alt="John Smith" class="rounded-circle" width="60" />
+                                                                            <div>
+                                                                                <h6 class="mb-0 fw-bold">John Smith</h6>
+                                                                                <small class="text-muted">Property Investor</small>
+                                                                            </div>
+                                                                        </div>
+                                                                    </div>
+                                                                </div>
+
+                                                                <div class="col-lg-4">
+                                                                    <div class="testimonial-card bg-white p-4 rounded shadow-sm">
+                                                                        <div class="mb-3">
+                                                                            <i class="fas fa-star text-primary"></i>
+                                                                            <i class="fas fa-star text-primary"></i>
+                                                                            <i class="fas fa-star text-primary"></i>
+                                                                            <i class="fas fa-star text-primary"></i>
+                                                                            <i class="fas fa-star text-primary"></i>
+                                                                        </div>
+                                                                        <p class="mb-4">
+                                                                            From start to finish, Royal Residence guided me through every step of the process. Their advice was invaluable, and they helped me secure a beautiful home. I couldn't be happier!
+                                                                        </p>
+                                                                        <div class="d-flex align-items-center gap-3">
+                                                                            <img src="https://c.animaapp.com/mgsfr7r8BUPWxM/img/img7-png.png" alt="Michael Brown" class="rounded-circle" width="60" />
+                                                                            <div>
+                                                                                <h6 class="mb-0 fw-bold">Michael Brown</h6>
+                                                                                <small class="text-muted">First-time Buyer</small>
+                                                                            </div>
+                                                                        </div>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+
+                                                        <div class="carousel-item">
+                                                            <div class="row g-4">
+                                                                <div class="col-lg-4">
+                                                                    <div class="testimonial-card bg-white p-4 rounded shadow-sm">
+                                                                        <div class="mb-3">
+                                                                            <i class="fas fa-star text-primary"></i>
+                                                                            <i class="fas fa-star text-primary"></i>
+                                                                            <i class="fas fa-star text-primary"></i>
+                                                                            <i class="fas fa-star text-primary"></i>
+                                                                            <i class="fas fa-star text-primary"></i>
+                                                                        </div>
+                                                                        <p class="mb-4">
+                                                                            The team at Royal Residence was fantastic! They provided expert guidance, answered all my questions, and made the process smooth. I'm very pleased with my new home, thanks to their support!
+                                                                        </p>
+                                                                        <div class="d-flex align-items-center gap-3">
+                                                                            <img src="https://c.animaapp.com/mgsfr7r8BUPWxM/img/img8-png.png" alt="Emily White" class="rounded-circle" width="60" />
+                                                                            <div>
+                                                                                <h6 class="mb-0 fw-bold">Emily White</h6>
+                                                                                <small class="text-muted">Homeowner</small>
+                                                                            </div>
+                                                                        </div>
+                                                                    </div>
+                                                                </div>
+
+                                                                <div class="col-lg-4">
+                                                                    <div class="testimonial-card bg-white p-4 rounded shadow-sm">
+                                                                        <div class="mb-3">
+                                                                            <i class="fas fa-star text-primary"></i>
+                                                                            <i class="fas fa-star text-primary"></i>
+                                                                            <i class="fas fa-star text-primary"></i>
+                                                                            <i class="fas fa-star text-primary"></i>
+                                                                            <i class="fas fa-star text-primary"></i>
+                                                                        </div>
+                                                                        <p class="mb-4">
+                                                                            Working with Royal Residence was a game-changer! They understood exactly what I was looking for and delivered beyond my expectations. Highly professional and trustworthy!
+                                                                        </p>
+                                                                        <div class="d-flex align-items-center gap-3">
+                                                                            <img src="https://c.animaapp.com/mgsfr7r8BUPWxM/img/img9-png.png" alt="David Miller" class="rounded-circle" width="60" />
+                                                                            <div>
+                                                                                <h6 class="mb-0 fw-bold">David Miller</h6>
+                                                                                <small class="text-muted">Real Estate Investor</small>
+                                                                            </div>
+                                                                        </div>
+                                                                    </div>
+                                                                </div>
+
+                                                                <div class="col-lg-4">
+                                                                    <div class="testimonial-card bg-white p-4 rounded shadow-sm">
+                                                                        <div class="mb-3">
+                                                                            <i class="fas fa-star text-primary"></i>
+                                                                            <i class="fas fa-star text-primary"></i>
+                                                                            <i class="fas fa-star text-primary"></i>
+                                                                            <i class="fas fa-star text-primary"></i>
+                                                                            <i class="fas fa-star text-primary"></i>
+                                                                        </div>
+                                                                        <p class="mb-4">
+                                                                            Excellent service from start to finish! The team was patient, knowledgeable, and helped me navigate the entire buying process with ease. I'm thrilled with my new home!
+                                                                        </p>
+                                                                        <div class="d-flex align-items-center gap-3">
+                                                                            <img src="https://c.animaapp.com/mgsfr7r8BUPWxM/img/img10-png.png" alt="Lisa Anderson" class="rounded-circle" width="60" />
+                                                                            <div>
+                                                                                <h6 class="mb-0 fw-bold">Lisa Anderson</h6>
+                                                                                <small class="text-muted">Happy Homeowner</small>
+                                                                            </div>
+                                                                        </div>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+
+                                                    <button class="carousel-control-prev" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+          </button>
+                                                    <button class="carousel-control-next" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+          </button>
+                                                </div>
+                                            </div>
+                        </section>
+
+                        <!-- Contact Form Section -->
+                        <section id="contact" class="py-5">
+                            <div class="container py-5">
+                                <div class="row align-items-center">
+                                    <div class="col-lg-6 mb-4 mb-lg-0">
+                                        <h2 class="display-5 fw-bold mb-4">Real Estate Inquiry Form</h2>
+                                        <p class="text-muted mb-4">
+                                            As the complexity of buildings to increase
+                                        </p>
+
+                                        <form>
+                                            <div class="mb-3">
+                                                <label class="form-label fw-bold">Inquiry Type</label>
+                                                <select class="form-select">
+                  <option>—Please choose an option—</option>
+                  <option>Buy</option>
+                  <option>Sell</option>
+                  <option>Rent</option>
+                </select>
+                                            </div>
+
+                                            <div class="row">
+                                                <div class="col-md-6 mb-3">
+                                                    <label class="form-label fw-bold">How to address</label>
+                                                    <select class="form-select">
+                    <option>—Please choose an option—</option>
+                    <option>Mr.</option>
+                    <option>Mrs.</option>
+                    <option>Ms.</option>
+                  </select>
+                                                </div>
+                                                <div class="col-md-6 mb-3">
+                                                    <label class="form-label fw-bold">Your Name</label>
+                                                    <input type="text" class="form-control" placeholder="Your Name" />
+                                                </div>
+                                            </div>
+
+                                            <div class="mb-3">
+                                                <label class="form-label fw-bold">Email</label>
+                                                <input type="email" class="form-control" placeholder="example@gmail.com" />
+                                            </div>
+
+                                            <div class="mb-3">
+                                                <label class="form-label fw-bold">Personnel Role</label>
+                                                <select class="form-select">
+                  <option>—Please choose an option—</option>
+                  <option>Buyer</option>
+                  <option>Seller</option>
+                  <option>Agent</option>
+                </select>
+                                            </div>
+
+                                            <div class="row">
+                                                <div class="col-md-6 mb-3">
+                                                    <label class="form-label fw-bold">Max Price</label>
+                                                    <input type="text" class="form-control" placeholder="$90" />
+                                                </div>
+                                                <div class="col-md-6 mb-3">
+                                                    <label class="form-label fw-bold">Min Size (Sq ft)</label>
+                                                    <input type="text" class="form-control" placeholder="20" />
+                                                </div>
+                                            </div>
+
+                                            <button type="submit" class="btn btn-primary btn-lg w-100 py-3">
+                SUBMIT
+              </button>
+                                        </form>
+                                    </div>
+
+                                    <div class="col-lg-6">
+                                        <img src="https://c.animaapp.com/mgsfr7r8BUPWxM/img/rectangle-9016.png" alt="Contact" class="img-fluid rounded" />
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+
+                        <!-- CTA Banner -->
+                        <section class="py-5 bg-primary text-white">
+                            <div class="container text-center py-4">
+                                <h3 class="display-6 fw-bold mb-4">
+                                    Uncover a Wide Range of Ways We Can Assist You.<br />Browse Through All Our Services Now!
+                                </h3>
+                                <button class="btn btn-dark btn-lg px-5">Explore Now Your Dream</button>
+                            </div>
+                        </section>
+
+                        <!-- Blog Section -->
+                        <section id="blogs" class="py-5">
+                            <div class="container py-5">
+                                <h2 class="text-center display-5 fw-bold mb-5">
+                                    Articles Related to
+                                    <span class="text-primary">Aesthetic Home Design</span>
+                                </h2>
+
+                                <div class="row g-4">
+                                    <div class="col-lg-6">
+                                        <div class="blog-card">
+                                            <img src="https://c.animaapp.com/mgsfr7r8BUPWxM/img/img6-png.png" alt="Blog" class="img-fluid rounded mb-3" />
+                                            <div class="d-flex gap-3 mb-2 text-muted small">
+                                                <span><i class="bi bi-calendar me-1"></i> Jan 05, 2025</span>
+                                                <span><i class="bi bi-clock me-1"></i> 2 min read</span>
+                                            </div>
+                                            <h4 class="fw-bold mb-3">
+                                                Discover unparalleled expertise in market
+                                            </h4>
+                                            <p class="text-muted">
+                                                Discover Unparalleled Expertise in the Real Estate Market, Providing In-Depth Knowledge, Strategic Insights, and Tailored Solutions to Help You Navigate Every Step of Your Property Journey with Confidence.
+                                            </p>
+                                        </div>
+                                    </div>
+
+                                    <div class="col-lg-6">
+                                        <div class="row g-3">
+                                            <div class="col-12">
+                                                <div class="blog-card-small bg-light p-3 rounded d-flex gap-3">
+                                                    <img src="https://c.animaapp.com/mgsfr7r8BUPWxM/img/img17-png.png" alt="Blog" class="rounded" style="width: 150px; height: 120px; object-fit: cover" />
+                                                    <div>
+                                                        <div class="d-flex gap-3 mb-2 text-muted small">
+                                                            <span>Jan 02, 2025</span>
+                                                            <span>2 min read</span>
+                                                        </div>
+                                                        <h6 class="fw-bold">
+                                                            Tips for Choosing House Paint Colors to Look Elegant and Comfortable
+                                                        </h6>
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                            <div class="col-12">
+                                                <div class="blog-card-small bg-light p-3 rounded d-flex gap-3">
+                                                    <img src="https://c.animaapp.com/mgsfr7r8BUPWxM/img/img18-png.png" alt="Blog" class="rounded" style="width: 150px; height: 120px; object-fit: cover" />
+                                                    <div>
+                                                        <div class="d-flex gap-3 mb-2 text-muted small">
+                                                            <span>Feb 15, 2025</span>
+                                                            <span>3 min read</span>
+                                                        </div>
+                                                        <h6 class="fw-bold">
+                                                            Modern and Functional Minimalist Home Design Inspirations
+                                                        </h6>
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                            <div class="col-12">
+                                                <div class="blog-card-small bg-light p-3 rounded d-flex gap-3">
+                                                    <img src="https://c.animaapp.com/mgsfr7r8BUPWxM/img/img19-png.png" alt="Blog" class="rounded" style="width: 150px; height: 120px; object-fit: cover" />
+                                                    <div>
+                                                        <div class="d-flex gap-3 mb-2 text-muted small">
+                                                            <span>Mar 27, 2025</span>
+                                                            <span>4 min read</span>
+                                                        </div>
+                                                        <h6 class="fw-bold">
+                                                            Common Home Design Mistakes to Avoid for a More Functional Living Space
+                                                        </h6>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+
+                        <!-- Footer -->
+                        <footer class="bg-dark text-white py-5">
+                            <div class="container py-4">
+                                <div class="row g-4">
+                                    <div class="col-lg-4">
+                                        <h3 class="fw-bold mb-4">LOGO HERE</h3>
+                                        <p class="mb-4">
+                                            Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s.
+                                        </p>
+                                        <div class="d-flex gap-2">
+                                            <a href="#" class="btn btn-outline-light btn-sm rounded-circle"><i class="bi bi-facebook"></i
+              ></a>
+                                            <a href="#" class="btn btn-outline-light btn-sm rounded-circle"><i class="bi bi-twitter"></i
+              ></a>
+                                            <a href="#" class="btn btn-outline-light btn-sm rounded-circle"><i class="bi bi-instagram"></i
+              ></a>
+                                        </div>
+                                    </div>
+
+                                    <div class="col-lg-2 col-md-4">
+                                        <h5 class="fw-bold mb-4">Quick Links</h5>
+                                        <ul class="list-unstyled">
+                                            <li class="mb-2">
+                                                <a href="#home" class="text-white text-decoration-none">Home</a>
+                                            </li>
+                                            <li class="mb-2">
+                                                <a href="#about" class="text-white text-decoration-none">About Us</a
+                >
+              </li>
+              <li class="mb-2">
+                <a href="#services" class="text-white text-decoration-none"
+                  >Services</a
+                >
+              </li>
+              <li class="mb-2">
+                <a href="#blogs" class="text-white text-decoration-none"
+                  >Blogs</a
+                >
+              </li>
+              <li class="mb-2">
+                <a href="#review" class="text-white text-decoration-none"
+                  >Review</a
+                >
+              </li>
+              <li class="mb-2">
+                <a href="#contact" class="text-white text-decoration-none"
+                  >Contact Us</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <div class="col-lg-2 col-md-4">
+            <h5 class="fw-bold mb-4">Services</h5>
+            <ul class="list-unstyled">
+              <li class="mb-2">
+                <a href="#" class="text-white text-decoration-none">Buy</a>
+                                            </li>
+                                            <li class="mb-2">
+                                                <a href="#" class="text-white text-decoration-none">Sell</a>
+                                            </li>
+                                            <li class="mb-2">
+                                                <a href="#" class="text-white text-decoration-none">Rental</a>
+                                            </li>
+                                            <li class="mb-2">
+                                                <a href="#" class="text-white text-decoration-none">Find My Stay</a
+                >
+              </li>
+              <li class="mb-2">
+                <a href="#" class="text-white text-decoration-none">Bracelet</a>
+                                            </li>
+                                        </ul>
+                                    </div>
+
+                                    <div class="col-lg-4 col-md-4">
+                                        <h5 class="fw-bold mb-4">Contact Information</h5>
+                                        <div class="mb-3">
+                                            <i class="bi bi-telephone me-2"></i>
+                                            <span>Phone Number: <strong>(888) 0000-000</strong></span>
+                                        </div>
+                                        <div class="mb-4">
+                                            <i class="bi bi-envelope me-2"></i>
+                                            <span>Email: <strong>info@yourdomainame.com</strong></span>
+                                        </div>
+
+                                        <h5 class="fw-bold mb-3">Subscribe Us:</h5>
+                                        <form class="d-flex gap-2">
+                                            <input type="email" class="form-control" placeholder="Enter your email address" />
+                                            <button type="submit" class="btn btn-light">SUBSCRIBE</button>
+                                        </form>
+                                    </div>
+                                </div>
+
+                                <hr class="my-4 border-secondary" />
+
+                                <div class="row">
+                                    <div class="col-md-6">
+                                        <p class="mb-0 small text-white">
+                                            Your Domain Name 2025 All Rights Reserved.
+                                        </p>
+                                    </div>
+                                    <div class="col-md-6 text-md-end">
+                                        <p class="mb-0 small text-white">
+                                            By continuing to use Your Domain name website, you consent to the use of cookies in accordance with our Cookie Policy and you agree with our Privacy Policy and Terms and Conditions.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </footer>
+
+                        <!-- Bootstrap JS -->
+                        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+                        <script src="script.js"></script>
+</body>
+
+</html>
